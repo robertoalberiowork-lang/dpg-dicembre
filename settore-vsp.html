@@ -9,6 +9,7 @@
 <script>document.documentElement.classList.add('js')</script>
 <script src="assets/comune.js"></script>
 </head><body class="r07 p-settore-vsp p-settore">
+<!-- DPG-WEB Rev. 09: pagina di dpg-dicembre (13/12/2026) corretta da _lavoro/r09/correzioni_r09.py -->
 <!-- DPG-WEB · DPG-WEB · Settore VSP · Rev. 07. FILE GENERATO da _lavoro/r07/build_r07.py: si modifica _lavoro/r07/pagine/settore-vsp.src.html.
      Testi dal dizionario I18N in fondo (it, de, en; il de e' una bozza). Dati: solo quelli di 00_CONTENUTI_REV06.md. -->
 <a class="salta" href="#contenuto" data-i="salta">Vai al contenuto</a>
@@ -87,13 +88,13 @@
       </div>
       <a class="pdf-settore" href="schede/DPG_Scheda_Settore_Mezzi_Speciali.pdf" type="application/pdf" hreflang="it"><span class="link"><span data-i="cta_pdf_set">Scheda PDF del settore</span> <span class="freccia" aria-hidden="true">↓</span></span><span class="meta"><span aria-hidden="true">IT</span><span class="solo-lettore" data-i="a7_pdf_lingua">in italiano</span> · <span data-mb="1.5">1,5</span>&nbsp;MB</span></a>
     </div>
-    <p class="settore-guida rivela r3" data-i="intro_g">Le parti giuste, oggi, si producono meglio in additive: sono quelle segnate.</p>
+    <p class="settore-guida rivela r3" data-i="intro_g">Le parti giuste, oggi, si producono meglio in additive: sono quelle numerate.</p>
   </div>
   <div class="cornice settore-cornice rivela r3">
     <figure class="cornice-dentro">
       <div class="tavola tavola--settore">
         <img src="assets/tav_vsp_hero.webp" width="1500" height="1000" alt="Rendering: autopompa su autotelaio a tre assi nel capannone di un allestitore; in poliammide sinterizzata le parti che si producono in additive" data-i-alt="alt_hero" fetchpriority="high" decoding="async">
-        <button type="button" class="richiamo attivo" style="--u:.29;--v:.093" aria-pressed="true">1<span class="pop"><b data-i="r1a">Testa torre faro</b><span data-i="r1b">FDM · Nylon 12CF</span></span></button>
+        <button type="button" class="richiamo attivo" style="--u:.29;--v:.15" aria-pressed="true">1<span class="pop"><b data-i="r1a">Testa torre faro</b><span data-i="r1b">FDM · Nylon 12CF</span></span></button>
         <button type="button" class="richiamo" style="--u:.594;--v:.304" aria-pressed="false">2<span class="pop"><b data-i="r2a">Monitor antincendio</b><span data-i="r2b">metallo · rete partner</span></span></button>
         <button type="button" class="richiamo" style="--u:.30;--v:.659" aria-pressed="false">3<span class="pop"><b data-i="r4a">Presa idrica: cornice e sportello</b><span data-i="r4b">SLS · PA12 · verniciatura 2K</span></span></button>
       </div>
@@ -106,7 +107,7 @@
         <dl class="cartiglio">
           <div><dt data-i="cg_tav">Tavola</dt><dd class="mono" data-i="cg_tav_v">TAV 02</dd></div>
           <div><dt data-i="cg_sog">Soggetto</dt><dd data-i="cg_sog_v">Autopompa su autotelaio a tre assi</dd></div>
-          <div><dt data-i="cg_rosso">Segnate</dt><dd data-i="cg_rosso_v">le parti che si producono in additive</dd></div>
+          <div><dt data-i="cg_rosso">Numerate</dt><dd data-i="cg_rosso_v">le parti che si producono in additive</dd></div>
           <div><dt data-i="cg_resa">Resa</dt><dd data-i="cg_resa_v">CAD di riferimento: non una commessa, non una foto</dd></div>
         </dl>
       </figcaption>
@@ -154,7 +155,7 @@
 <section class="sezione su-nero sez-dentro" id="dentro" aria-labelledby="h-dentro">
   <div class="griglia testa-split">
     <div class="ts-titolo rivela"><p class="occhiello" data-i="s2o">Dentro il veicolo</p><h2 id="h-dentro" data-i="s2t">Dal telaio all'allestimento</h2></div>
-    <p class="ts-lead lead lead--corpo rivela r2" data-i="s2p">Il camion è di serie. L'allestimento no: e l'allestimento sta nei vani, sul tetto e sul retro.</p>
+    <p class="ts-lead lead lead--corpo rivela r2" data-i="s2p">Il camion è di serie. L'allestimento no: e l'allestimento sta nei vani, sul tetto, sul retro e in cabina.</p>
   </div>
   <ol class="griglia sequenza">
     <li class="seq-voce rivela"><figure><span class="seq-img"><img src="assets/tav_vsp_telaio.webp" width="1000" height="750" alt="Rendering: autotelaio a tre assi senza allestimento" data-i-alt="alt_p1" loading="lazy" decoding="async"></span><figcaption class="etichetta" data-i="p1">01 · Autotelaio</figcaption></figure></li>
@@ -196,6 +197,58 @@
         </tbody>
       </table>
       <p class="dentro-nota" data-i="d_nota">Materiale e finitura per famiglia si confermano insieme, sul vostro capitolato.</p>
+    </div>
+  </div>
+
+  <!-- Rev. 09 (13/12/2026): la cabina. Generato da _lavoro/r09/cabina_r09.py -->
+  <div class="griglia mappa mappa-cabina" id="cabina">
+    <figure class="mappa-tav rivela">
+      <div class="mappa-img">
+        <img src="assets/tav_vsp_cabina.webp" width="1500" height="1000" alt="Rendering: interno della cabina dell&#x27;autopompa, con plancia a sezioni, consolle dei comandi, bocchette, supporto per radio e tablet, porta-documenti, copertura del montante e maniglia; sette marcatori da C1 a C7" data-i-alt="alt_cab" loading="lazy" decoding="async">
+        <span class="etichetta tav-et" aria-hidden="true" data-i="st_tav_c">Tav. 05 · resa illustrativa</span>
+        <ol class="marcatori" aria-hidden="true"><li style="--x:35.5%;--y:65.0%">C1</li><li style="--x:49.0%;--y:70.0%">C2</li><li style="--x:77.0%;--y:55.5%">C3</li><li style="--x:59.8%;--y:53.5%">C4</li><li style="--x:71.0%;--y:69.0%">C5</li><li style="--x:91.0%;--y:37.5%">C6</li><li style="--x:87.6%;--y:62.0%">C7</li></ol>
+      </div>
+      <figcaption data-i="dida_cab">Resa illustrativa: non una commessa, non una fotografia.</figcaption>
+    </figure>
+    <div class="mappa-lato rivela r2">
+      <h3 data-i="cab_t">La cabina, commessa per commessa</h3>
+      <p data-i="cab_p">Il camion arriva con la sua cabina di serie. Plancia, comandi e supporti degli apparati cambiano invece con l&#x27;ente e con la commessa: sono pezzi da decine, non da migliaia.</p>
+      <table class="distinta">
+        <thead><tr><th scope="col" data-i="d_cod">Cod.</th><th scope="col" data-i="d_comp">Famiglia di componenti</th></tr></thead>
+        <tbody>
+          <tr><td class="cod">C1</td><td><span class="d-nome" data-i="cab_d1">Plancia a sezioni, giunzioni sotto le cornici degli strumenti</span><span class="spec" data-i="cab_e1">PA2200 · SLS · F2 2K goffrato</span></td></tr>
+          <tr><td class="cod">C2</td><td><span class="d-nome" data-i="cab_d2">Consolle e pulsantiera dei comandi</span><span class="spec" data-i="cab_e2">PA2200 · SLS · F2</span></td></tr>
+          <tr><td class="cod">C3</td><td><span class="d-nome" data-i="cab_d3">Bocchette dell&#x27;aria con alette orientabili</span><span class="spec" data-i="cab_e3">PA11 · SLS · nero in massa</span></td></tr>
+          <tr><td class="cod">C4</td><td><span class="d-nome" data-i="cab_d4">Supporti per radio, tablet e telecamere</span><span class="spec" data-i="cab_e4">Nylon 12CF · FDM</span></td></tr>
+          <tr><td class="cod">C5</td><td><span class="d-nome" data-i="cab_d5">Porta-documenti e portaoggetti, con scarico</span><span class="spec" data-i="cab_e5">PA11 · SLS · F1</span></td></tr>
+          <tr><td class="cod">C6</td><td><span class="d-nome" data-i="cab_d6">Coperture dei montanti e cornici</span><span class="spec" data-i="cab_e6">PA2200 · SLS · F2</span></td></tr>
+          <tr><td class="cod">C7</td><td><span class="d-nome" data-i="cab_d7">Maniglie e tamponi morbidi</span><span class="spec" data-i="cab_e7">TPU 90A · SLS</span></td></tr>
+        </tbody>
+      </table>
+      <p class="dentro-nota" data-i="cab_nota">Dove il capitolato chiede il fuoco, le parti dell&#x27;abitacolo passano a Ultem 9085 in FDM. La classe si verifica sul vostro capitolato, prima dell&#x27;ordine.</p>
+    </div>
+  </div>
+  <div class="griglia mappa mappa-varianti">
+    <figure class="mappa-tav rivela">
+      <div class="mappa-img">
+        <img src="assets/tav_vsp_cabina_varianti.webp" width="1500" height="1000" alt="Rendering: due versioni della stessa consolle centrale su un banco d&#x27;officina, una antracite goffrata, una rossa con uno stemma generico in rilievo" data-i-alt="alt_var" loading="lazy" decoding="async">
+        <span class="etichetta tav-et" aria-hidden="true" data-i="st_tav_v">Tav. 06 · resa illustrativa</span>
+      </div>
+      <figcaption data-i="dida_var">Resa illustrativa: lo stemma è generico, non di un ente.</figcaption>
+    </figure>
+    <div class="mappa-lato rivela r2">
+      <h3 data-i="per_t">La cabina su misura</h3>
+      <p data-i="per_p">La stessa consolle per due flotte: cambiano colore, comandi e stemma, non lo stampo. La variante è un file.</p>
+      <table class="distinta">
+        <thead><tr><th scope="col" data-i="d_cod">Cod.</th><th scope="col" data-i="per_comp">Che cosa si personalizza</th></tr></thead>
+        <tbody>
+          <tr><td class="cod">01</td><td><span class="d-nome" data-i="per_1">La disposizione di comandi e strumenti, sulla commessa</span></td></tr>
+          <tr><td class="cod">02</td><td><span class="d-nome" data-i="per_2">Il colore: smalto 2K a RAL, opaco o goffrato contro i riflessi</span></td></tr>
+          <tr><td class="cod">03</td><td><span class="d-nome" data-i="per_3">Lo stemma o il logo dell&#x27;ente, in rilievo nel pezzo</span></td></tr>
+          <tr><td class="cod">04</td><td><span class="d-nome" data-i="per_4">Le sedi degli apparati che cambiano: radio, tablet, telecamere</span></td></tr>
+          <tr><td class="cod">05</td><td><span class="d-nome" data-i="per_5">Le versioni per i climi freddi</span></td></tr>
+        </tbody>
+      </table>
     </div>
   </div>
 </section>
@@ -488,6 +541,37 @@
 <script>
 const I18N={
 "it": {
+"cab_t": "La cabina, commessa per commessa",
+"cab_p": "Il camion arriva con la sua cabina di serie. Plancia, comandi e supporti degli apparati cambiano invece con l'ente e con la commessa: sono pezzi da decine, non da migliaia.",
+"alt_cab": "Rendering: interno della cabina dell'autopompa, con plancia a sezioni, consolle dei comandi, bocchette, supporto per radio e tablet, porta-documenti, copertura del montante e maniglia; sette marcatori da C1 a C7",
+"st_tav_c": "Tav. 05 · resa illustrativa",
+"dida_cab": "Resa illustrativa: non una commessa, non una fotografia.",
+"cab_d1": "Plancia a sezioni, giunzioni sotto le cornici degli strumenti",
+"cab_e1": "PA2200 · SLS · F2 2K goffrato",
+"cab_d2": "Consolle e pulsantiera dei comandi",
+"cab_e2": "PA2200 · SLS · F2",
+"cab_d3": "Bocchette dell'aria con alette orientabili",
+"cab_e3": "PA11 · SLS · nero in massa",
+"cab_d4": "Supporti per radio, tablet e telecamere",
+"cab_e4": "Nylon 12CF · FDM",
+"cab_d5": "Porta-documenti e portaoggetti, con scarico",
+"cab_e5": "PA11 · SLS · F1",
+"cab_d6": "Coperture dei montanti e cornici",
+"cab_e6": "PA2200 · SLS · F2",
+"cab_d7": "Maniglie e tamponi morbidi",
+"cab_e7": "TPU 90A · SLS",
+"cab_nota": "Dove il capitolato chiede il fuoco, le parti dell'abitacolo passano a Ultem 9085 in FDM. La classe si verifica sul vostro capitolato, prima dell'ordine.",
+"per_t": "La cabina su misura",
+"per_p": "La stessa consolle per due flotte: cambiano colore, comandi e stemma, non lo stampo. La variante è un file.",
+"alt_var": "Rendering: due versioni della stessa consolle centrale su un banco d'officina, una antracite goffrata, una rossa con uno stemma generico in rilievo",
+"st_tav_v": "Tav. 06 · resa illustrativa",
+"dida_var": "Resa illustrativa: lo stemma è generico, non di un ente.",
+"per_comp": "Che cosa si personalizza",
+"per_1": "La disposizione di comandi e strumenti, sulla commessa",
+"per_2": "Il colore: smalto 2K a RAL, opaco o goffrato contro i riflessi",
+"per_3": "Lo stemma o il logo dell'ente, in rilievo nel pezzo",
+"per_4": "Le sedi degli apparati che cambiano: radio, tablet, telecamere",
+"per_5": "Le versioni per i climi freddi",
 "a7_pdf_lingua": "in italiano",
 "alt_hero": "Rendering: autopompa su autotelaio a tre assi nel capannone di un allestitore; in poliammide sinterizzata le parti che si producono in additive",
 "alt_mappa": "Rendering: vista laterale dell'autopompa con vani aperti e sette marcatori numerati, da 01 a 07",
@@ -521,7 +605,7 @@ const I18N={
 "cg_pro": "Processo",
 "cg_resa": "Resa",
 "cg_resa_v": "CAD di riferimento: non una commessa, non una foto",
-"cg_rosso": "Segnate",
+"cg_rosso": "Numerate",
 "cg_rosso_v": "le parti che si producono in additive",
 "cg_sog": "Soggetto",
 "cg_sog_v": "Autopompa su autotelaio a tre assi",
@@ -599,7 +683,7 @@ const I18N={
 "hf_o": "Domande frequenti",
 "hf_ts": "Le domande che arrivano dal vostro settore.",
 "intro": "Un allestimento vive in serie da decine di veicoli, ogni commessa ha le sue varianti, e la flotta resta in servizio per vent'anni. Su numeri così lo stampo non si ammortizza mai.",
-"intro_g": "Le parti giuste, oggi, si producono meglio in additive: sono quelle segnate.",
+"intro_g": "Le parti giuste, oggi, si producono meglio in additive: sono quelle numerate.",
 "k_l1": "stampi da ammortizzare: la variante per l'ente è un file",
 "k_l2": "anni di flotta: il ricambio si riordina identico",
 "k_l3": "smalto a specifica: colore del cliente, stabile agli UV",
@@ -683,7 +767,7 @@ const I18N={
 "s1o": "Il conto che conoscete",
 "s1t": "Quattro voci del vostro conto economico",
 "s2o": "Dentro il veicolo",
-"s2p": "Il camion è di serie. L'allestimento no: e l'allestimento sta nei vani, sul tetto e sul retro.",
+"s2p": "Il camion è di serie. L'allestimento no: e l'allestimento sta nei vani, sul tetto, sul retro e in cabina.",
 "s2t": "Dal telaio all'allestimento",
 "s3o": "Materiali",
 "s3t": "I materiali per il settore",
@@ -707,6 +791,37 @@ const I18N={
 "vol": "Volume cm³"
 },
 "de": {
+"cab_t": "Das Fahrerhaus, Auftrag für Auftrag",
+"cab_p": "Der Lkw kommt mit seinem Serien-Fahrerhaus. Armaturenbrett, Bedienelemente und Gerätehalter wechseln dagegen mit dem Betreiber und dem Auftrag: Teile in Dutzenden, nicht in Tausenden.",
+"alt_cab": "Rendering: Fahrerhaus des Löschfahrzeugs innen, mit geteiltem Armaturenbrett, Bedienkonsole, Luftdüsen, Halter für Funkgerät und Tablet, Dokumentenfach, Säulenverkleidung und Griff; sieben Markierungen von C1 bis C7",
+"st_tav_c": "Taf. 05 · illustrative Darstellung",
+"dida_cab": "Illustrative Darstellung: kein Kundenauftrag, keine Fotografie.",
+"cab_d1": "Geteiltes Armaturenbrett, Fugen unter den Instrumentenrahmen",
+"cab_e1": "PA2200 · SLS · F2 2K strukturiert",
+"cab_d2": "Konsole und Bedienfeld",
+"cab_e2": "PA2200 · SLS · F2",
+"cab_d3": "Luftdüsen mit verstellbaren Lamellen",
+"cab_e3": "PA11 · SLS · durchgefärbt schwarz",
+"cab_d4": "Halter für Funkgerät, Tablet und Kameras",
+"cab_e4": "Nylon 12CF · FDM",
+"cab_d5": "Dokumenten- und Ablagefächer, mit Ablauf",
+"cab_e5": "PA11 · SLS · F1",
+"cab_d6": "Säulenverkleidungen und Rahmen",
+"cab_e6": "PA2200 · SLS · F2",
+"cab_d7": "Griffe und weiche Puffer",
+"cab_e7": "TPU 90A · SLS",
+"cab_nota": "Wo das Lastenheft Brandschutz verlangt, wechseln die Teile im Fahrerhaus zu Ultem 9085 im FDM. Die Klasse prüfen wir an Ihrem Lastenheft, vor der Bestellung.",
+"per_t": "Das Fahrerhaus nach Maß",
+"per_p": "Dieselbe Konsole für zwei Flotten: Farbe, Bedienelemente und Wappen ändern sich, nicht das Werkzeug. Die Variante ist eine Datei.",
+"alt_var": "Rendering: zwei Versionen derselben Mittelkonsole auf einer Werkbank, eine anthrazit strukturiert, eine rot mit einem neutralen Wappen in Relief",
+"st_tav_v": "Taf. 06 · illustrative Darstellung",
+"dida_var": "Illustrative Darstellung: das Wappen ist neutral, nicht das eines Betreibers.",
+"per_comp": "Was sich anpassen lässt",
+"per_1": "Die Anordnung von Bedienelementen und Instrumenten, je Auftrag",
+"per_2": "Die Farbe: 2K-Lack nach RAL, matt oder strukturiert gegen Spiegelungen",
+"per_3": "Das Wappen oder Logo des Betreibers, im Teil als Relief",
+"per_4": "Die Aufnahmen für wechselnde Geräte: Funk, Tablet, Kameras",
+"per_5": "Die Versionen für kaltes Klima",
 "a7_pdf_lingua": "auf Italienisch",
 "alt_hero": "Rendering: Löschfahrzeug auf dreiachsigem Fahrgestell in der Halle eines Aufbauherstellers; aus gesintertem Polyamid die additiv gefertigten Teile",
 "alt_mappa": "Rendering: Seitenansicht des Löschfahrzeugs mit offenen Geräteräumen und sieben nummerierten Markierungen, 01 bis 07",
@@ -740,7 +855,7 @@ const I18N={
 "cg_pro": "Verfahren",
 "cg_resa": "Darstellung",
 "cg_resa_v": "Referenz-CAD: kein Kundenauftrag, kein Foto",
-"cg_rosso": "Markiert",
+"cg_rosso": "Nummeriert",
 "cg_rosso_v": "die Teile, die additiv gefertigt werden",
 "cg_sog": "Gegenstand",
 "cg_sog_v": "Löschfahrzeug auf dreiachsigem Fahrgestell",
@@ -818,7 +933,7 @@ const I18N={
 "hf_o": "Häufige Fragen",
 "hf_ts": "Die Fragen aus Ihrer Branche.",
 "intro": "Ein Aufbau lebt in Serien von Dutzenden Fahrzeugen, jeder Auftrag hat seine Varianten, und die Flotte bleibt zwanzig Jahre im Dienst. Bei solchen Stückzahlen amortisiert sich kein Werkzeug.",
-"intro_g": "Die richtigen Teile entstehen heute besser additiv: es sind die markierten.",
+"intro_g": "Die richtigen Teile entstehen heute besser additiv: es sind die nummerierten.",
 "k_l1": "Werkzeuge zu amortisieren: jede Variante ist eine Datei",
 "k_l2": "Jahre Flotte: Ersatzteile identisch nachbestellt",
 "k_l3": "Lack nach Vorgabe: Kundenfarbe, UV-beständig",
@@ -902,7 +1017,7 @@ const I18N={
 "s1o": "Ihre Kostenrechnung",
 "s1t": "Vier Posten Ihrer Kalkulation",
 "s2o": "Im Fahrzeug",
-"s2p": "Der Lkw ist Serie. Der Aufbau nicht: und der Aufbau sitzt in den Fächern, auf dem Dach und am Heck.",
+"s2p": "Der Lkw ist Serie. Der Aufbau nicht: und der Aufbau sitzt in den Fächern, auf dem Dach, am Heck und im Fahrerhaus.",
 "s2t": "Vom Chassis zum Aufbau",
 "s3o": "Materialien",
 "s3t": "Die Materialien für die Branche",
@@ -926,6 +1041,37 @@ const I18N={
 "vol": "Volumen cm³"
 },
 "en": {
+"cab_t": "The cab, order by order",
+"cab_p": "The truck arrives with its series cab. Dashboard, controls and equipment mounts change with the operator and the order: parts in dozens, not thousands.",
+"alt_cab": "Render: inside the fire engine cab, with sectioned dashboard, control console, air vents, radio and tablet mount, document holder, pillar cover and grab handle; seven markers from C1 to C7",
+"st_tav_c": "Plate 05 · illustrative render",
+"dida_cab": "Illustrative render: not a customer order, not a photograph.",
+"cab_d1": "Sectioned dashboard, joints hidden under the instrument bezels",
+"cab_e1": "PA2200 · SLS · F2 2K textured",
+"cab_d2": "Console and control panel",
+"cab_e2": "PA2200 · SLS · F2",
+"cab_d3": "Air vents with adjustable louvres",
+"cab_e3": "PA11 · SLS · black throughout",
+"cab_d4": "Mounts for radio, tablet and cameras",
+"cab_e4": "Nylon 12CF · FDM",
+"cab_d5": "Document holders and storage trays, with drain",
+"cab_e5": "PA11 · SLS · F1",
+"cab_d6": "Pillar covers and bezels",
+"cab_e6": "PA2200 · SLS · F2",
+"cab_d7": "Grab handles and soft bumpers",
+"cab_e7": "TPU 90A · SLS",
+"cab_nota": "Where the specification asks for fire performance, cab parts move to Ultem 9085 in FDM. The class is checked against your specification, before the order.",
+"per_t": "The cab, made to measure",
+"per_p": "The same console for two fleets: colour, controls and crest change, not the tool. The variant is a file.",
+"alt_var": "Render: two versions of the same centre console on a workshop bench, one textured anthracite, one red with a generic embossed crest",
+"st_tav_v": "Plate 06 · illustrative render",
+"dida_var": "Illustrative render: the crest is generic, not an operator's.",
+"per_comp": "What can be customised",
+"per_1": "The layout of controls and instruments, per order",
+"per_2": "The colour: 2K paint to RAL, matt or textured against reflections",
+"per_3": "The operator's crest or logo, embossed in the part",
+"per_4": "Seats for the equipment that changes: radio, tablet, cameras",
+"per_5": "Cold-climate versions",
 "a7_pdf_lingua": "in Italian",
 "alt_hero": "Render: fire engine on a three-axle chassis in a body builder's hall; additively made parts in sintered polyamide",
 "alt_mappa": "Render: side view of the fire engine with open lockers and seven numbered markers, 01 to 07",
@@ -959,7 +1105,7 @@ const I18N={
 "cg_pro": "Process",
 "cg_resa": "Rendering",
 "cg_resa_v": "Reference CAD: not a customer order, not a photo",
-"cg_rosso": "Marked",
+"cg_rosso": "Numbered",
 "cg_rosso_v": "the parts produced in additive",
 "cg_sog": "Subject",
 "cg_sog_v": "Fire engine on a three-axle chassis",
@@ -1037,7 +1183,7 @@ const I18N={
 "hf_o": "FAQ",
 "hf_ts": "The questions from your sector.",
 "intro": "An outfit lives in series of dozens of vehicles, every order has its variants, and the fleet stays in service for twenty years. At those numbers a mould never pays back.",
-"intro_g": "The right parts, today, are better made additively: they are the ones marked.",
+"intro_g": "The right parts, today, are better made additively: they are the ones numbered.",
 "k_l1": "tooling to amortise: each variant is a file",
 "k_l2": "years of fleet life: the spare is reordered identical",
 "k_l3": "enamel to specification: customer colour, UV-stable",
@@ -1121,7 +1267,7 @@ const I18N={
 "s1o": "The economics you know",
 "s1t": "Four lines of your cost account",
 "s2o": "Inside the vehicle",
-"s2p": "The truck is series production. The outfit is not: and the outfit lives in the lockers, on the roof and at the rear.",
+"s2p": "The truck is series production. The outfit is not: and the outfit lives in the lockers, on the roof, at the rear and in the cab.",
 "s2t": "From chassis to outfit",
 "s3o": "Materials",
 "s3t": "Materials for the sector",
